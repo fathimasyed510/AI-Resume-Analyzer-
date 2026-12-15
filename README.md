@@ -145,20 +145,6 @@ After pushing the repository to GitHub:
 4. Add `GEMINI_API_KEY` under the deployment secrets.
 5. Deploy.
 
-## 📸 Screenshots
-
-Add screenshots of your running application to:
-
-```text
-screenshots/demo.png
-```
-
-Then replace this section with:
-
-```markdown
-![AI Resume Analyzer Demo](screenshots/demo.png)
-```
-
 ## 🔮 Future Improvements
 
 - [ ] DOCX resume support
